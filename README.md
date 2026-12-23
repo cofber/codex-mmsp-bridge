@@ -110,6 +110,9 @@ Requirements: **Node.js 22+**, **Codex CLI** with `wire_api = "responses"`, an M
 - Changing the provider name hides sessions of other providers in `/resume`.
 - `vendor/` is a third-party MIT project (small personal repo); re-copy its `src/` and run `node build.mjs` to update.
 
+## +
+仓库不包含 dist/bridge.cjs（已加入 .gitignore），按 README 第 2 步先执行 npm install && npm run build 生成后再运行 node src/server.mjs 即可；本机目录里的 dist/ 还在，不受影响。
+
 ## Credits & license
 
 - This repo: MIT (see `LICENSE`).
