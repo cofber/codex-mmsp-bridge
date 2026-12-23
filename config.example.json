@@ -1,0 +1,11 @@
+{
+  "upstream": "https://go.penguin.ooo/api/v1",
+  "apiKey": "ep_your_mmsp_api_key_here",
+  "adapterPort": 8792,
+  "bridgePort": 8791,
+  "maxTokensCap": 8192,
+  "localKey": "local-mmsp-bridge-key",
+  "searchProxy": true,
+  "searchModel": "deepseek-search",
+  "maxSearchRounds": 3
+}

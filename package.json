@@ -1,0 +1,13 @@
+{
+  "name": "codex-mmsp-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Responses API adapter for Codex -> mmsp-bridge (Chat Completions) -> MMSP upstream",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}
